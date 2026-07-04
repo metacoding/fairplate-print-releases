@@ -4,7 +4,7 @@ Signed APK release assets for [FairPlatePrint](https://github.com/metacoding/Fai
 
 ## What this repo is
 
-This repo exists **solely** to host signed Android APKs publicly so paired devices in the field can download updates without GitHub credentials. The source code, build system, and signing pipeline all live in the private `metacoding/FairPlate` repo.
+This repo exists **solely** to host signed Android APKs publicly so paired devices in the field can download updates without GitHub credentials.
 
 Each release here is automated:
 
